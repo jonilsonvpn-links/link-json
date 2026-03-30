@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Jonilson VPN",
+    "icon": "fa-shield-vpn",
+    "description": "VPN rápida e segura, versão modificada 4.2.5",
+    "mediafireUrl": "https://www.mediafire.com/file/yaz8y0ag6ba96bc/JONILSON_VPN_4.2.5.apk/file",
+    "fileSize": "25 MB"
+  },
+  {
+    "title": "HTTP Injector Config",
+    "icon": "fa-file-archive",
+    "description": "Arquivo de configuração HTTP Injector, funciona com prazo",
+    "mediafireUrl": "https://www.mediafire.com/file/e9l1xv9vzlz659p/jonilsonvpnHttp.ehi/file",
+    "fileSize": "18 KB"
+  }
+]
